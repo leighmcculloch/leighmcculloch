@@ -6,15 +6,13 @@
 
 🔭 To that end I contribute to the development of the [Stellar] network.
 
-💻 At the moment I build with [Rust], [Go], and [TypeScript] ([Deno]), but that will change.
+💻 At the moment I build with [Rust] and [Go] mostly, and whatever else I need to get stuff done.
 
 🗣️ Find ways to connect with me at [leighm.cc][me].
 
 [Go]: https://go.dev
 [PostgreSQL]: https://postgresql.org
 [Rust]: https://www.rust-lang.org
-[TypeScript]: https://typescriptlang.org
-[Deno]: http://deno.com
 
 [Wasm]: https://webassembly.org
 [Stellar]: https://stellar.org
